@@ -779,6 +779,9 @@ Some entries now live inside other skills or use a different name.
   MCP servers, GPTs, and agent tools.
 - [PolySkill](https://polyskill.ai): Skill registry and CLI with [public
   source](https://github.com/MrSpacemann/polyskill).
+- [Agent Skills Directory](https://suedeai.directory): Scores skills for Claude
+  Code, Codex and OpenClaw on a published 0-99 rubric, with scripts, credentials
+  and outside hosts listed on full skill pages before you install.
 - [Claude Skills 中文市集](https://claudeskill.me): Read Chinese-language tutorials
   for Claude skills and plugins.
 
